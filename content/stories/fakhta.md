@@ -3,6 +3,7 @@
 title: "Fakhta"
 description: "blablabla"
 date: "2026-03-10"
+pdf: "/pdfs/fakhta.pdf"
 draft: false
 ---
 
