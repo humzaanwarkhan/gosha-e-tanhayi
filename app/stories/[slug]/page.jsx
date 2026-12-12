@@ -19,7 +19,7 @@ export default async function StoryPage({ params }) {
           Gosha-e-tanhayi<span>A small sanctuary for the written word</span>
         </Link>
         <nav>
-          <Link href="/stories">Stories</Link>
+          <Link href="/stories">Afsaaney</Link>
           <Link href="/blog">Journal</Link>
         </nav>
       </header>

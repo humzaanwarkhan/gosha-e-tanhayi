@@ -1,7 +1,7 @@
 
 ---
 title: "Gard-e-raah"
-description: "blablabla"
+description: "..."
 date: "2026-03-10"
 pdf: "/pdfs/gard-e-raah.pdf"
 draft: false

@@ -39,7 +39,7 @@ se...”
 Muqtada ne chidhe hue andaz me dono se kaha. Wo neend me dooba hua tha, aur
 bohot chidhchidha ho raha tha. Usko ye hasi-mazaq, tafri-baazi aur shorgul nahin
 pasand. Aur apne peechhe kutton ko lagane wali in dono ki harkat se wo khasa chidh
-gaya tha.
+gaya tha.maangta
 Suhail ne scooty start kari, aur aahista-aahista chalane laga...
 Thand itni badh chuki thi ke scooty ki raftar aur tez nahi kari jaa sakti thi, kyuki
 thandi hawayon ke thappad un teeno ke mooh par pad rahe the, khaskar Suhail ke.

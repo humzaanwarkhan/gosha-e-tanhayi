@@ -1,7 +1,7 @@
 
 ---
-title: "bazgasht"
-description: "blablabla"
+title: "Bazgasht"
+description: "Bazgasht ek farsi lafz hai, jis ke mayne hain 'home-coming' ya 'return'. Meri likhi kahaniyon me se sab se zyada qirdar aur manazir Bazgasht me hai. Maine ise bohot waqt de kar likha hai, aur yahi wajah hai ke mujhe isme maujood qirdar aur jagahon se ek unsiyat ho gayi hai. Mai is kahani ko ab aap ke hawale karta hun..."
 date: "2026-03-10"
 pdf: "/pdfs/bazgasht.pdf"
 draft: false
@@ -229,6 +229,9 @@ Fazal ne sar hila kar jawab diya.
 Gaurav ye keh kar apne kamre me gaya aur kuchh der baad ek lifafah le kar aaya. 
 “Ye lo. Isme humare ghar ka pata aur telephone number likha hai. Aur neeche humara London wala pata bhi likha hai, hum abhi kuchh din tak Europe me hi hain. Taqreeban ek-dedh hafta.” 
 Fazal ne lifafa le liya. Aur dono se London me milne ka vaada kiya. 
+
+[[PAGEBREAK]]
+
 Fazal ne ghar ke darwaze par dastak di. Fariha ne darwaza khola. 
 “Welcome home!” 
 Tanziya lehje me usne kaha. 
